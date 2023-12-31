@@ -10,4 +10,9 @@ While floating-point notation is not supported, any real number is supported:
 
 Please do note that numbers are still subject to [floating-point inaccuracy](https://stackoverflow.com/a/2100502). 
 
-**WIP**
+## Operators
+Currently, these operators are supported (and executed in order of):
+
+ 1. Power (`^`)
+ 2. Multiply, divide (`*` & `/`)
+ 3. Add, subtract (`+` & `-`)
