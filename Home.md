@@ -1,5 +1,10 @@
 Welcome to the math-expressions wiki! This page will be a quick guide on the syntax required by the parser.
 
+# Usage
+```java
+MathExpression.parse("1 + 1 - 3 + x").setVariable("x", 9).evaluate(); // output: 8
+```
+
 # Syntax
 
 ## Numbers
