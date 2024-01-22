@@ -21,3 +21,6 @@ Currently, these operators are supported (and executed in order of):
  1. Power (`^`)
  2. Multiply, divide (`*` & `/`)
  3. Add, subtract (`+` & `-`)
+
+## Parentheses
+Opening parentheses are paired with the closest closing parentheses. 
