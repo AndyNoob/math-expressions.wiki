@@ -23,4 +23,7 @@ Currently, these operators are supported (and executed in order of):
  3. Add, subtract (`+` & `-`)
 
 ## Parentheses
-Opening parentheses are paired with the closest closing parentheses. 
+Opening parentheses are paired with the closest closing parentheses, where inner most parentheses are prioritized to match (basically how you would expect them to match in programming languages). 
+
+## Functions & Variables
+The program identifies variables as a token that contains characters that isn't a number or an operator. If the variable is followed by a `(`, the program will then attempt to call the function with that name instead (e.g. `variable * (1)` vs `function(1)`). 
